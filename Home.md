@@ -1,7 +1,7 @@
 Welcome to the ex250310_first wiki!
 
 [네이버~](https://www.naver.com)
-*[[c언어 주요 문법 정리]]
+* [[c언어 주요 문법 정리]]
 
 ***
 
